@@ -1,0 +1,3 @@
+# The zip is uploaded to GitHub Releases, not committed.
+release-assets/
+*.zip
