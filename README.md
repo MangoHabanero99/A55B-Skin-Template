@@ -2,7 +2,7 @@
 
 Make your own skins for the [A-55B Evictor](https://github.com/MangoHabanero99/A55B-Evictor), a Blueprinter aircraft mod for **Nuclear Option**.
 
-**Download:** `A-55B_Skin_Template_<version>.zip` from [Releases](../../releases). It is for A-55B Evictor **0.1.3 and newer**. Skins made for it do not fit 0.1.2 or older.
+**Download:** `A-55B_Skin_Template_<version>.zip` from [Releases](../../releases). It is for A-55B Evictor **1.0.0 and newer**. Skins made for it do not fit 0.1.2 or older.
 
 ![Two test skins made with the template](images/test-skins.jpg)
 
